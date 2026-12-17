@@ -1,4 +1,4 @@
-
+[![Infrastructure Security](https://github.com/hectorandresladino/laboratorios-OpenShift/actions/workflows/infrastructure-security.yml/badge.svg?branch=main)](https://github.com/hectorandresladino/laboratorios-OpenShift/actions/workflows/infrastructure-security.yml)
 # Red Hat OpenShift | Cloud Engineering Laboratories
 
 ![OpenShift](https://img.shields.io/badge/Red_Hat_OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
