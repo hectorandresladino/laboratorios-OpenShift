@@ -1,0 +1,16 @@
+# SECURITY TEST ONLY
+# Intentionally insecure Kubernetes configuration.
+# DO NOT DEPLOY OR MERGE.
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: insecure-security-test
+spec:
+  containers:
+    - name: test-container
+      image: nginx:latest
+      securityContext:
+        privileged: true
+        runAsUser: 0
+        allowPrivilegeEscalation: true
